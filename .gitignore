@@ -1,0 +1,14 @@
+# Local runtime / server artifacts (keep world saves in GitHub Releases)
+trail/
+journey/
+paper_server*/
+*.jar
+*.zip
+*.log
+*.env
+.env*
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

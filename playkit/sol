@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+import os,time,json,sys
+from pathlib import Path
+if '-p' not in sys.argv:
+ print("gpt-6.1-sol   GPT-6.1 Sol (Low)")
+ sys.exit()
+folder=Path(__file__).resolve().parent/'mind'
+key=str(time.time_ns())
+f=folder/(key+'.txt')
+temp=folder/(key+'.tmp')
+temp.write_text(sys.argv[sys.argv.index('-p')+1])
+temp.rename(f)
+response=folder/(key+'.reply')
+for i in range(860):
+ if response.exists():
+  print(json.dumps({'status':'SUCCESS','model':'gpt-6.1-sol','response':response.read_text()}))
+  sys.exit()
+ time.sleep(.05)
+(folder/(key+'.expired')).touch()
+sys.exit(1)

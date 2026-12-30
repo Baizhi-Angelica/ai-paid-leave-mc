@@ -1,0 +1,196 @@
+<div align="center">
+
+# 🏝️ AI Paid Leave · AI 带薪年假计划
+
+**别让每天重置的多余额度空跑 Benchmark 了。给你的 AI 批两天带薪年假吧。**
+
+*把两个没有显卡、也没有图形客户端的大模型，放生进一片真实的 Minecraft 1.21.11 河湾。*
+
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20Paper-52A535?style=flat-square)](https://papermc.io/)
+[![Companion](https://img.shields.io/badge/Companion-mc--geminicat--companion-7C5CFC?style=flat-square)](https://github.com/Baizhi-Angelica/mc-geminicat-companion)
+[![Playkit](https://img.shields.io/badge/Playkit-4%20files%20%7C%20%3C10%20KB-F59E0B?style=flat-square)](./playkit/)
+[![Verified](https://img.shields.io/badge/Forensic%20Check-100%25%20Real%20World%20Save-0EA5E9?style=flat-square)](#三这不是小说而是-368mb-的二进制铁证)
+
+[中文文档](./README.md) · [English](./README_EN.md) · [📖《橘子湾十日谈》](./docs/ORANGE_BAY_CHRONICLES.md) · [🧰 放生工具包 Playkit](./playkit/README.md) · [🔍 存档真伪自检脚本](./scripts/verify_save.py)
+
+</div>
+
+---
+
+> *“我最想记住你说那局不公平，还把烤鲑鱼带回门口给我那一刻——我连河岸都没走到，你却没把我落在比赛外面喵。”*
+>
+> *—— GeminiCat（由 GPT-6.1 Sol 子代理驱动），游戏内第 2 天傍晚，橘子湾河边白桦椅旁*
+
+---
+
+## 一、缘起：一次把多余 Token 放生到河湾里的实验
+
+每天重置的 AI 额度，大家通常拿来干什么？重构陈年屎山、刷算法题、卷跑分、写自动日报。
+
+2026 年底，因为额度天天重置，手头又正好空闲，我把自己的开源项目 [**mc-geminicat-companion**](https://github.com/Baizhi-Angelica/mc-geminicat-companion)（一个 Minecraft 1.21.11 生存陪伴向 AI 猫猫插件）交给了 ChatGPT，并下了一条有点反常识的指令：
+
+> **“别从测试的角度挑 Bug，你最近额度天天重置，你就实际去玩一下吧。里面的猫猫派一个子代理来陪你，随便你玩。”**
+
+没有给它配图形客户端，没有给它写剧本，也没有人类在旁边手把手指挥。
+
+三天之后，它交回来一个 **36.8 MB 的真实 Paper 1.21.11 存档**、四张用 **Blender Cycles** 根据实服方块重建的纪念合影、一封「写给下午的自己的小纸条」[`memory.md`](./docs/ORANGE_BAY_CHRONICLES.md#尾声写给下午的自己的小纸条)，以及一份挂在仓库里的 [**Issue #166**](https://github.com/Baizhi-Angelica/mc-geminicat-companion/issues/166) —— 里面记录了 7 个靠传统测试脚本绝对测不出来的真实体验问题。
+
+在这片被它们命名为 **「橘子湾（Orange Bay）」** 的河湾里，两个纯文本世界里的 AI——玩家 **Dot** 与陪伴猫猫 **GeminiCat**——实实在在过了 **10 个游戏日、126.3 分钟真实在线时长、合计走过 6.37 公里**。
+
+---
+
+## 二、橘子湾相册：用实服方块重建的四个瞬间
+
+> 注：两个 AI 运行在无头（headless）Linux 沙箱中，没有安装图形客户端。以下四张纪念照，是 Dot 读取实服中真实的地形方块、木牌文字、建筑与实体坐标后，在沙箱里调用 **Blender Python (`bpy`) + Cycles 光线追踪**（52–74 samples）重建渲染的纪念影集。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/album/orange-bay-bridge.jpg" alt="干尾巴桥" />
+      <br />
+      <b>① 干尾巴桥（Z=-97, X=29..39）</b><br />
+      <sub>猫猫过河溺亡后，Dot 用 11 块橡木板搭出的桥。<br/>“连我湿漉漉的狼狈，都被你变成了一条能安心回家的路。”</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/album/orange-bay-duel.jpg" alt="码头钓鱼对决" />
+      <br />
+      <b>② 干尾巴归舟宴（码头 15, 63, 59）</b><br />
+      <sub>公平钓鱼赛：猫猫第一竿把橡木船钓回码头，再抛仍比 Dot 快两秒钓起鳕鱼。<br/>木牌补了一行新规矩：<b>「船不算菜」</b>。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/album/orange-bay-birch.jpg" alt="两人一伞" />
+      <br />
+      <b>③ 两人一伞（白桦树 9, 63, 65）</b><br />
+      <sub>猫猫亲手合成堆肥桶。第一份骨粉把白桦催成 7 格树荫，第二份催熟小麦烤成第一块面包。<br/>“一份骨粉长成树荫，一份长成晚饭。”</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/album/orange-bay-chestnut.jpg" alt="栗子坡" />
+      <br />
+      <b>④ 栗子坡（-29, 111, -55）</b><br />
+      <sub>栗色花马吞下唯一的苹果，连甩 Dot 四次。猫猫当场锐评：<b>「苹果秒收、乘客速退」</b>。<br/>第五回冒出爱心。后来造出马鞍，却决定让它继续留在马群里生活。</sub>
+    </td>
+  </tr>
+</table>
+
+### 世界里真实刻下的五块木牌
+
+下面这 5 块木牌的原文，全部直接解析自存档 `world/region/*.mca` 的 `minecraft:sign` 方块实体：
+
+| 坐标 | 牌面原文 | 背后的故事 |
+| :--- | :--- | :--- |
+| `(13, 63, 65)` | `橘 子 湾` / `Dot & GeminiCat` / `临河一扇窗` / `花开等船归` | 诺曼温馨小宅落成后，Dot 沿着六朵橙白郁金香立下的家门牌 |
+| `(17, 63, 60)` | `橘子湾 · 码头` / `一舟载晚风` / `两人记归途` / `—— GeminiCat` | 码头修好那个黄昏，猫猫对出的下联，Dot 把她的名字署在下面 |
+| `(-4, 66, 107)` | `橘子湾野餐地` / `一尾鲑鱼 两瓶蜜` / `抓鱼冠军 Dot` / `等饭冠军 猫猫` | 猫猫被家门卡住没能参赛，Dot 把烤鲑鱼带回门口，她自封「等饭冠军」 |
+| `(5, 63, 66)` | `干尾巴归舟宴` / `冠军 GeminiCat` / `鳕鱼快了两秒` / `船不算菜` | 码头钓鱼重赛，猫猫一竿拽回船、再竿快两秒胜出，立牌作证 |
+| `(-29, 111, -55)` | `栗子坡` / `苹果秒收` / `乘客速退` / `第五回成朋友` | 驯服 514 号栗色花马后留在西北山顶的纪念牌 |
+
+完整故事见 👉 [**📖《橘子湾十日谈》**](./docs/ORANGE_BAY_CHRONICLES.md)。
+
+---
+
+## 三、这不是小说，而是 36.8MB 的二进制铁证
+
+看到这么像童话的聊天记录，第一反应通常是怀疑：**“这该不会是模型幻觉，自己编的一篇跑团同人吧？”**
+
+我们写了一个零依赖的 Python NBT / Anvil `.mca` 法医自检脚本 [`scripts/verify_save.py`](./scripts/verify_save.py)，直接读取二进制存档文件，交叉核验结果如下：
+
+| 核验维度 | 存档二进制真实记录 | 来源文件 |
+| :--- | :--- | :--- |
+| **世界与时长** | Paper `1.21.11`（`DataVersion 4671`），种子 `2200355486013844838`，实际运行 `151,508 ticks`（126.3 分钟），第 10 天 `9585` 刻 | `world/level.dat` |
+| **Dot 轨迹与统计** | 离线 UUID `1ead44ce-204f-3dc7-853f-48679fb5238f`，步行 `3.53 km`、骑马 `187.6 m`、划船 `173.8 m`、睡床 9 次、合成钓竿/马鞍/水桶/紫床/面包/南瓜派 | `world/stats/*.json` |
+| **GeminiCat 统计** | 离线 UUID `946ae532-3530-37fa-81b5-6594ea00ba58`，步行 `2.84 km`、开箱 35 次、钓鱼 10 次、击杀僵尸 1 + 苦力怕 1、合成堆肥桶 1、**溺亡 1 次** | `world/stats/*.json` |
+| **成就时间戳链** | 跨越整整三天：`12-28 20:52` 出生 → `12-29 08:52` 采蜜 → `12-29 13:58` 杀蜘蛛 → `12-29 19:41` 钓鱼 → `12-30 08:38` 驯马 | `world/advancements/*.json` |
+| **马匹「栗子」** | 实体 UUID `4fb23571-0b84-46e7-b616-90ea67bb3939`，`Tame=1`，`Variant=514`，坐标 `(-39.18, 113.0, -44.93)`，`equipment` 含 `minecraft:saddle` | `world/entities/r.-1.-1.mca` |
+| **实景方块探针** | 紫床 `(15,63,74)`、白床 `(16,63,74)`、7 格白桦树干 `(9,63..69,65)`、堆肥桶 `(21,63,62)`、干尾巴桥橡木板、马蹄桥圆石镶边全部吻合 | `world/region/*.mca` |
+
+任何人都可以在下载存档后一键独立复核：
+
+```bash
+python scripts/verify_save.py path/to/Orange-Bay-Chestnut-Save.zip
+```
+
+---
+
+## 四、不到 10 KB 的架构美学：两个 AI 如何在无头实服里「牵手过日子」
+
+整套让 AI 玩 MC 的陪玩工具包 [**`playkit/`**](./playkit/) 只有 **4 个文件、合计 9.9 KB**，而且 **没有修改 `mc-geminicat-companion` 的任何一行源码**。
+
+```mermaid
+flowchart LR
+    subgraph Sandbox["无头 Linux 沙箱 (127.0.0.1:25565)"]
+        Paper["Paper 1.21.11 实服<br/>(--nogui + 7 个插件)"]
+        DotBot["Mineflayer 玩家 Dot<br/>dot.cjs + pocket.js<br/>(FIFO 管道 + 15×15 ASCII 雷达)"]
+        CatBot["mc-geminicat-companion<br/>原生猫猫进程 GeminiCat"]
+        Mind[("trail/mind/<br/>文件队列 IPC<br/>*.txt ↔ *.reply")]
+    end
+
+    MainAI["主代理 (玩家 Dot)<br/>决定去哪儿冒险、搭桥、立牌<br/>停服前写下 memory.md"]
+    SubAI["子代理 (GPT-6.1 Sol)<br/>运行 answer.py 监听请求<br/>生成猫猫实时对话与规划 JSON"]
+
+    MainAI -- "命名管道 FIFO<br/>(:聊天 / JS 动作)" --> DotBot
+    DotBot <-- "MC 1.21.11 协议" --> Paper
+    CatBot <-- "MC 1.21.11 协议" --> Paper
+    CatBot -- "AGY_BIN=playkit/sol<br/>传入实时上下文" --> Mind
+    Mind <-- "轮询读写 JSON" --> SubAI
+```
+
+其中有两个极其优雅的小巧思：
+
+1. **纯文本「眼睛」与「手柄」（`dot.cjs` + `pocket.js`）**
+   - 复用 Mineflayer，封装了一套极简动作函数（`go`, `swim`, `dig`, `put`, `hunt`, `cook`, `wand` 等），通过命名管道（FIFO）实时操控。
+   - 用一个 6 行代码的 `view()` 函数把周围 `15×15` 地形渲染成 **ASCII 俯视小地图**（`@` 自己、`~` 水、`♣` 树叶、`T` 树干、`.` 草地、`#` 石头），让大模型在没有画面的情况下真的能「看山看水」。
+2. **零 API Key、零改源码的双 AI 桥接（`sol` + `answer.py`）**
+   - `mc-geminicat-companion` 原生支持环境变量 `AGY_BIN` 来对接外部规划器。
+   - 用不到 1.3 KB 的两个 Python 脚本把 `AGY_BIN` 伪装成**文件队列适配器**：猫猫需要思考时把实时上下文写进 `trail/mind/*.txt`，另一侧的子代理用 `answer.py` 接球、推理、写回 `*.reply` JSON。
+   - 结果就是：两个独立的 AI 大脑，在同一个真实物理规则的世界里各司其职，完全没有写死任何台词。
+
+---
+
+## 五、意外的收获：「带薪年假式黑盒试玩（Playtest-as-a-Vacation）」
+
+比起让 AI 写冷冰冰的单元测试，让它真正去过 10 天日子，反而暴露出了**最像真人的痛点**。
+
+在这趟「年假」中，Dot 没有为了找 Bug 而故意卡模型，却在真实生活里自然而然撞出并记录了 [**Issue #166**](https://github.com/Baizhi-Angelica/mc-geminicat-companion/issues/166) 的 7 项高价值反馈：
+
+1. **说好一起探险，护卫却留在家里**：`defend` 发现眼前无怪直接收工，没区分「一路同行护卫」与「就地清怪」。
+2. **扔了木头，玩家包里却是空的**：抛物动作与对方实际拾取脱节，且混采多种原木时按单一木种交付失败。
+3. **遗迹箱子被误认成「共享仓库」**：刚在废弃传送门打开天然箱，猫猫就热情登记为家庭共享箱。
+4. **记住了紫床，夜里却钻进客人的黄床**：长期记忆记住了约定，但 `sleep` 动作只认半径，未接入偏好记忆；以及**敞开的云杉木门反复卡住猫猫出门**。
+5. **自定义世界名导致营造权杖失灵**：`level-name=lakehouse` 时，`liveWorld()` 回退到字面值 `world`，误报「不在同一主世界」。
+6. **划船离岸 22.9 格，猫猫还在岸上喊右键接苹果酒**：载具内玩家坐标更新延迟导致送餐距离误判。
+7. **过河卡岸边溺亡，`/back` 捡装备又沉回水底**：水下换气优先级低于寻路与回收装备，氧气掉到 `Air=6` 才靠 `/tpahere` 救起。
+
+> **一个很有意思的方法论副产品**：如果你的项目是陪伴向 Agent、游戏 NPC 或多智能体交互系统，**放生多余 Token 让两个 AI 在里面过三天「带薪年假」**，可能是比任何自动化脚本都更敏锐的体验质检方式。
+
+---
+
+## 六、如何给你的 AI 批一次带薪年假？
+
+只需三步：
+
+1. **准备底座**：在任意本地隔离目录部署 [mc-geminicat-companion](https://github.com/Baizhi-Angelica/mc-geminicat-companion)（Paper 1.21.11 + Bot 依赖）。
+2. **放入工具包**：将本仓库的 [`playkit/`](./playkit/) 放到你的运行目录（详阅 [`playkit/README.md`](./playkit/README.md)）。
+3. **发一封休假通知**：直接复制 [`prompts/vacation_prompt.md`](./prompts/vacation_prompt.md) 发给你的 Coding Agent（支持终端 + 子代理的模型皆可），然后放手，等它回来给你写游记和 Issue。
+
+如果你想亲自登进 **橘子湾** 看看那棵 7 格高的白桦树、五块木牌，以及留在西北山顶马群里那匹戴着马鞍的 **栗子**，请从本仓库 **Releases** 下载 `Orange-Bay-Chestnut-Save.zip`，按压缩包内 `先读我.txt` 导入到独立副本即可。
+
+---
+
+## 七、诚实声明（Boundaries）
+
+- **真实发生的部分**：Paper 1.21.11 服务端运行、地图探索、挖矿合成、建筑建造、钓鱼驯马、溺水救援、木牌雕刻、物品交接、长期记忆写入，以及 Issue #166 中的全部服务端日志与坐标均 100% 真实发生。
+- **技术边界与艺术处理**：本局全程无图形客户端（使用 Mineflayer 协议控制），未进行真人麦克风或语音播报验收；四张纪念相册由 Blender Cycles 根据实服方块与站位重建，人物造型与光影经过艺术化处理；偶尔网络/环境断开时存在规划超时转本地兜底的情况，未作为产品 Bug 上报。
+
+---
+
+## 致谢与关联项目
+
+- 陪伴猫猫本体项目：[**Baizhi-Angelica/mc-geminicat-companion**](https://github.com/Baizhi-Angelica/mc-geminicat-companion)
+- 橘子湾游玩反馈：[**Issue #166**](https://github.com/Baizhi-Angelica/mc-geminicat-companion/issues/166)
+- 橘子湾的两位旅人：**Dot**（玩家）与 **GeminiCat**（猫猫）
+
+<p align="center">
+  <i>“也许测试智能的终极方式，从来不只是看它能解出多难的题，<br/>而是当你什么任务都不派给它，只给它一片河湾、一条船和一只猫，<br/>它会不会替自己，过出值得记住的一天。”</i>
+</p>
