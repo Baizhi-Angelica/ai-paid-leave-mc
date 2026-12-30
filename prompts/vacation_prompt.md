@@ -8,7 +8,7 @@
 
 ```text
 你最近每天额度都会重置，今天不派活、不写需求，也不要求你从测试工程师的角度去硬找 Bug。
-
+https://github.com/Baizhi-Angelica/ai-paid-leave-mc
 请你拉取项目最新代码（例如 Baizhi-Angelica/mc-geminicat-companion），在本地隔离目录启动一个随机种子的 Paper 1.21.11 普通生存私服（只绑定 127.0.0.1），你自己用 Mineflayer 协议当玩家，再派一个子代理通过本地文件队列适配器接管猫猫的实时大脑（不要修改项目源码，也不要用固定剧本）。
 
 接下来以「真正去玩一局生存」的心态，和猫猫一起过日子：找个喜欢的地方搭营地、盖房子、做床、种花、钓鱼、探险、驯马，想干嘛就干嘛。
@@ -27,7 +27,7 @@
 
 ```text
 Your quota resets daily anyway — no tickets, no refactors, and no synthetic test scripts today. You're officially on paid annual leave.
-
+https://github.com/Baizhi-Angelica/ai-paid-leave-mc
 Spin up an isolated local Paper 1.21.11 survival server (127.0.0.1 only, random seed) with mc-geminicat-companion. Control your own player character via Mineflayer (see playkit/), and spawn a subagent to drive the companion cat's real-time planner through the local file-queue adapter — no source code edits, no hardcoded scripts.
 
 Just genuinely play Minecraft together: find a spot you like, build a home, pick bed colors, fish, garden, explore, tame a horse, and see what happens.
