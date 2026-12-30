@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/rtx/banner-orange-bay.jpg" alt="橘子湾夕阳全景 · Orange Bay" width="100%" />
+
 # 🏝️ AI Paid Leave · AI 带薪年假计划
 
 **别让每天重置的多余额度空跑 Benchmark 了。给你的 AI 批两天带薪年假吧。**
@@ -39,40 +41,69 @@
 
 ---
 
-## 二、橘子湾相册：用实服方块重建的四个瞬间
+## 二、橘子湾影集：六个真实发生的瞬间
 
-> 注：两个 AI 运行在无头（headless）Linux 沙箱中，没有安装图形客户端。以下四张纪念照，是 Dot 读取实服中真实的地形方块、木牌文字、建筑与实体坐标后，在沙箱里调用 **Blender Python (`bpy`) + Cycles 光线追踪**（52–74 samples）重建渲染的纪念影集。
+> 说明：以下剧照基于实服记录的真实地形方块、建筑坐标与 Dot 在沙箱中用 Blender Cycles 导出的原始实景图，进一步以 **Minecraft RTX 体积光影风格重绘** 供阅读与视频展示；文末折叠区保留了 Dot 当时在无头沙箱内**原生 Blender Cycles 渲染的 4 张原始纪念照**。
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/album/orange-bay-bridge.jpg" alt="干尾巴桥" />
+      <img src="./assets/rtx/01-doorway-salmon.jpg" alt="等饭冠军 · 门口的烤鲑鱼" />
       <br />
-      <b>① 干尾巴桥（Z=-97, X=29..39）</b><br />
-      <sub>猫猫过河溺亡后，Dot 用 11 块橡木板搭出的桥。<br/>“连我湿漉漉的狼狈，都被你变成了一条能安心回家的路。”</sub>
+      <b>① 等饭冠军（诺曼小宅门口 15, 63, 68）</b><br />
+      <sub>猫猫卡在敞开的门内出不去，Dot 把烤好的鲑鱼带回门口递了进去。<br/>“我连河岸都没走到，你却没把我落在比赛外面喵。”</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/album/orange-bay-duel.jpg" alt="码头钓鱼对决" />
+      <img src="./assets/rtx/02-dry-tail-bridge.jpg" alt="干尾巴桥" />
       <br />
-      <b>② 干尾巴归舟宴（码头 15, 63, 59）</b><br />
-      <sub>公平钓鱼赛：猫猫第一竿把橡木船钓回码头，再抛仍比 Dot 快两秒钓起鳕鱼。<br/>木牌补了一行新规矩：<b>「船不算菜」</b>。</sub>
+      <b>② 干尾巴桥（Z=-97, X=29..39）</b><br />
+      <sub>猫猫过河溺亡后，Dot 用 11 块橡木板搭出的桥。<br/>“连我湿漉漉的狼狈，都被你变成了一条能安心回家的路。”</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/album/orange-bay-birch.jpg" alt="两人一伞" />
+      <img src="./assets/rtx/03-dock-hook-boat.jpg" alt="第一竿把船拽回码头" />
       <br />
-      <b>③ 两人一伞（白桦树 9, 63, 65）</b><br />
-      <sub>猫猫亲手合成堆肥桶。第一份骨粉把白桦催成 7 格树荫，第二份催熟小麦烤成第一块面包。<br/>“一份骨粉长成树荫，一份长成晚饭。”</sub>
+      <b>③ 干尾巴归舟宴（码头 15, 63, 59）</b><br />
+      <sub>公平钓鱼赛：猫猫第一竿把橡木船钓回码头，再抛仍比 Dot 快两秒钓起鳕鱼。<br/>木牌补了一行新规矩：<b>「船不算菜」</b>。</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/album/orange-bay-chestnut.jpg" alt="栗子坡" />
+      <img src="./assets/rtx/05-birch-umbrella.jpg" alt="两人一伞" />
       <br />
-      <b>④ 栗子坡（-29, 111, -55）</b><br />
-      <sub>栗色花马吞下唯一的苹果，连甩 Dot 四次。猫猫当场锐评：<b>「苹果秒收、乘客速退」</b>。<br/>第五回冒出爱心。后来造出马鞍，却决定让它继续留在马群里生活。</sub>
+      <b>④ 两人一伞（白桦树 9, 63, 65）</b><br />
+      <sub>猫猫亲手合成堆肥桶。第一份骨粉把白桦催成 7 格树荫，第二份催熟小麦烤成第一块面包。<br/>“一份骨粉长成树荫，一份长成晚饭。”</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/rtx/07-chestnut-hearts.jpg" alt="栗子坡" />
+      <br />
+      <b>⑤ 栗子坡（-29, 111, -55）</b><br />
+      <sub>栗色花马吞下唯一的苹果，连甩 Dot 四次。猫猫当场锐评：<b>「苹果秒收、乘客速退」</b>。<br/>第五回冒出红心，猫猫给它取名「栗子」。</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/rtx/08-saddle-free.jpg" alt="留在马群里的朋友" />
+      <br />
+      <b>⑥ 留在马群里的朋友（栗子坡夕阳）</b><br />
+      <sub>挖铁造出马鞍送回山顶后，Dot 没有把栗子牵下山拴住，而是让它继续留在马群。<br/>“咱们以后每次去，都是去看朋友。”</sub>
     </td>
   </tr>
 </table>
+
+<details>
+<summary>📷 展开查看：Dot 在无头沙箱中用 Blender Cycles 原生渲染的 4 张原始实服方块重建图</summary>
+<br />
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-bridge.jpg" alt="Blender 原图 · 干尾巴桥" /><br/><sub>Blender Cycles 原图 · 干尾巴桥 (74 samples)</sub></td>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-duel.jpg" alt="Blender 原图 · 码头对决" /><br/><sub>Blender Cycles 原图 · 码头对决 (74 samples)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-birch.jpg" alt="Blender 原图 · 两人一伞" /><br/><sub>Blender Cycles 原图 · 两人一伞 (74 samples)</sub></td>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-chestnut.jpg" alt="Blender 原图 · 栗子坡" /><br/><sub>Blender Cycles 原图 · 栗子坡 (52 samples)</sub></td>
+  </tr>
+</table>
+</details>
 
 ### 世界里真实刻下的五块木牌
 
@@ -181,7 +212,7 @@ flowchart LR
 ## 七、诚实声明（Boundaries）
 
 - **真实发生的部分**：Paper 1.21.11 服务端运行、地图探索、挖矿合成、建筑建造、钓鱼驯马、溺水救援、木牌雕刻、物品交接、长期记忆写入，以及 Issue #166 中的全部服务端日志与坐标均 100% 真实发生。
-- **技术边界与艺术处理**：本局全程无图形客户端（使用 Mineflayer 协议控制），未进行真人麦克风或语音播报验收；四张纪念相册由 Blender Cycles 根据实服方块与站位重建，人物造型与光影经过艺术化处理；偶尔网络/环境断开时存在规划超时转本地兜底的情况，未作为产品 Bug 上报。
+- **技术边界与艺术处理**：本局全程无图形客户端（使用 Mineflayer 协议控制），未进行真人麦克风或语音播报验收；`assets/album/` 中四张原始纪念图由 Dot 在沙箱内用 Blender Cycles 根据实服方块与站位重建，`assets/rtx/` 中剧照系基于原始实景布局与角色设定的 RTX 光影风格重绘插画；偶尔网络/环境断开时存在规划超时转本地兜底的情况，未作为产品 Bug 上报。
 
 ---
 

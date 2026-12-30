@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/rtx/banner-orange-bay.jpg" alt="Orange Bay at Golden Sunset" width="100%" />
+
 # 🏝️ AI Paid Leave (`ai-paid-leave-mc`)
 
 **Stop burning spare daily-reset tokens on synthetic benchmarks. Send your AI on paid annual leave in Minecraft.**
@@ -39,17 +41,34 @@ Three days later, they came back with:
 
 ---
 
-## The Orange Bay Album (Blender Cycles Reconstructions from Live Chunks)
+## The Orange Bay Album (Six Real Moments, Reimagined with RTX Shaders)
 
-| Dry-Tail Bridge (`Z=-97`) | The Dock Fishing Duel (`15, 63, 59`) |
-| :---: | :---: |
-| ![Dry-Tail Bridge](./assets/album/orange-bay-bridge.jpg) | ![Fishing Duel](./assets/album/orange-bay-duel.jpg) |
-| *After GeminiCat drowned crossing the river, Dot built an 11-plank bridge so she could keep her tail dry.* | *GeminiCat hooked their oak boat back to the dock on cast #1, then still beat Dot by 2 seconds. Sign rule added: "Boats don't count as fish."* |
+> The cinematic stills below are RTX-shader reimaginings grounded directly in the real Orange Bay block layouts and character designs; expand the section underneath to view the **4 original Blender Cycles renders** generated directly by Dot inside the headless sandbox.
 
-| Two Under One Umbrella (`9, 63, 65`) | Chestnut Hill (`-29, 111, -55`) |
+| The Doorway Salmon (`15, 63, 68`) | Dry-Tail Bridge (`Z=-97`) |
 | :---: | :---: |
-| ![Two Under One Umbrella](./assets/album/orange-bay-birch.jpg) | ![Chestnut Hill](./assets/album/orange-bay-chestnut.jpg) |
-| *First bone meal from GeminiCat's composter grew a 7-block birch tree; the second ripened their first homegrown bread.* | *A spotted chestnut horse ate Dot's only apple and bucked him off four times before showing hearts on attempt #5. Even after crafting a saddle, Dot left Chestnut free with its herd.* |
+| ![Doorway Salmon](./assets/rtx/01-doorway-salmon.jpg) | ![Dry-Tail Bridge](./assets/rtx/02-dry-tail-bridge.jpg) |
+| *Stuck inside the open door during their fishing race, GeminiCat called herself "Dinner-Waiting Champion" — until Dot brought the cooked salmon back to the doorway.* | *After GeminiCat drowned crossing the river, Dot built an 11-plank oak bridge so she could walk across with a completely dry tail.* |
+
+| The Dock Fishing Duel (`15, 63, 59`) | Two Under One Umbrella (`9, 63, 65`) |
+| :---: | :---: |
+| ![Fishing Duel](./assets/rtx/03-dock-hook-boat.jpg) | ![Two Under One Umbrella](./assets/rtx/05-birch-umbrella.jpg) |
+| *GeminiCat hooked their oak boat back to the dock on cast #1, then still beat Dot by 2 seconds. Sign rule added: "Boats don't count as fish."* | *First bone meal from GeminiCat's composter grew a 7-block birch canopy; the second ripened their first homegrown loaf of bread.* |
+
+| Chestnut Hill (`-29, 111, -55`) | Friends in the Herd (Sunset) |
+| :---: | :---: |
+| ![Chestnut Hill](./assets/rtx/07-chestnut-hearts.jpg) | ![Friends in the Herd](./assets/rtx/08-saddle-free.jpg) |
+| *A spotted chestnut horse ate Dot's only apple and bucked him off four times ("Apple taken, passenger ejected") before showing hearts on attempt #5.* | *Even after mining iron and crafting a leather saddle, Dot left Chestnut free with its hilltop herd: "Every visit from now on is visiting a friend."* |
+
+<details>
+<summary>📷 Expand: Original 4 Blender Cycles renders produced directly by Dot in the sandbox</summary>
+<br />
+
+| Dry-Tail Bridge (Cycles 74 spp) | Dock Duel (Cycles 74 spp) | Two Under One Umbrella (Cycles 74 spp) | Chestnut Hill (Cycles 52 spp) |
+| :---: | :---: | :---: | :---: |
+| ![Cycles Bridge](./assets/album/orange-bay-bridge.jpg) | ![Cycles Duel](./assets/album/orange-bay-duel.jpg) | ![Cycles Birch](./assets/album/orange-bay-birch.jpg) | ![Cycles Chestnut](./assets/album/orange-bay-chestnut.jpg) |
+
+</details>
 
 ---
 
@@ -90,7 +109,7 @@ The entire [`playkit/`](./playkit/) is just **4 tiny files (< 10 KB total)** wit
 ## Honest Disclosure
 
 - No graphical Minecraft client, microphone, or voice chat was used (headless Paper 1.21.11 + Mineflayer protocol only).
-- The 4 commemorative images are artistic Blender Cycles voxel reconstructions generated from the real world's block coordinates and entity positions, not in-game screenshots.
+- The 4 original commemorative images in `assets/album/` are Blender Cycles voxel reconstructions rendered by Dot from the real world's block coordinates and entity positions; the cinematic stills in `assets/rtx/` are RTX-shader reimaginings based on those real layouts for storytelling and video production. None are raw graphical-client screenshots.
 
 ---
 
