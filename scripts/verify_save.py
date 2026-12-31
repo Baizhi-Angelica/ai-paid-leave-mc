@@ -179,29 +179,41 @@ def verify_archive(zip_path: Path) -> None:
                     print(f"      Completed non-recipe advancements: {len(milestones)}")
         print()
 
-        # 3. Signs decoded directly from Anvil region .mca
-        print("[3] In-World Signs Decoded from Anvil .mca Chunks")
+        # 3. Signs & signed written books decoded directly from Anvil region .mca
+        print("[3] In-World Signs & Signed Books Decoded from Anvil .mca Chunks")
         sign_count = 0
+        books = []
         for mca in sorted(n for n in names if n.startswith(wprefix + "region/r.") and n.endswith(".mca")):
             for ch in parse_mca_chunks(z.read(mca)):
                 for be in ch.get("block_entities", []):
-                    if "sign" in be.get("id", ""):
+                    bid = be.get("id", "")
+                    if "sign" in bid:
                         sign_count += 1
                         x, y, zc = be.get("x"), be.get("y"), be.get("z")
                         lines = be.get("front_text", {}).get("messages", [])
-                        print(f"    ({x}, {y}, {zc}) -> {' / '.join(str(line) for line in lines)}")
+                        print(f"    SIGN ({x}, {y}, {zc}) -> {' / '.join(str(line) for line in lines)}")
+                    for it in be.get("Items", []):
+                        if it.get("id") == "minecraft:written_book":
+                            content = it.get("components", {}).get("minecraft:written_book_content", {})
+                            title = content.get("title", {}).get("raw", "?")
+                            author = content.get("author", "?")
+                            pages = len(content.get("pages", []))
+                            books.append((be.get("x"), be.get("y"), be.get("z"), bid, title, author, pages))
         if sign_count == 0:
             print("    (No signs found)")
+        for bx, by, bz, bid, title, author, pages in books:
+            print(f"    BOOK ({bx}, {by}, {bz}) [{bid}] -> 《{title}》 by {author} ({pages} pages)")
         print()
 
-        # 4. Tamed horses decoded from entity .mca
-        print("[4] Tamed Horses Decoded from Entity .mca Chunks")
-        horse_count = 0
+        # 4. Tamed horses, tamed cats & baby calves decoded from entity .mca
+        print("[4] Notable Animals Decoded from Entity .mca Chunks")
+        found_any = False
         for mca in sorted(n for n in names if n.startswith(wprefix + "entities/r.") and n.endswith(".mca")):
             for ch in parse_mca_chunks(z.read(mca)):
                 for ent in ch.get("Entities", []):
-                    if ent.get("id") == "minecraft:horse" and ent.get("Tame"):
-                        horse_count += 1
+                    eid = ent.get("id", "")
+                    if eid == "minecraft:horse" and ent.get("Tame"):
+                        found_any = True
                         huuid = int_array_to_uuid(ent["UUID"]) if "UUID" in ent else "?"
                         owner = int_array_to_uuid(ent["Owner"]) if "Owner" in ent else "?"
                         owner_name = known_uuids.get(owner, owner)
@@ -209,11 +221,26 @@ def verify_archive(zip_path: Path) -> None:
                         equip = ent.get("equipment", {})
                         has_saddle = "saddle" in equip or ent.get("SaddleItem") is not None
                         print(
-                            f"    UUID={huuid} | Variant={ent.get('Variant')} | Owner={owner_name} "
+                            f"    HORSE UUID={huuid} | Variant={ent.get('Variant')} | Owner={owner_name} "
                             f"| Saddled={has_saddle} | Pos={pos}"
                         )
-        if horse_count == 0:
-            print("    (No tamed horses found)")
+                    elif eid == "minecraft:cat" and "Owner" in ent:
+                        found_any = True
+                        cuuid = int_array_to_uuid(ent["UUID"]) if "UUID" in ent else "?"
+                        owner = int_array_to_uuid(ent["Owner"])
+                        owner_name = known_uuids.get(owner, owner)
+                        pos = [round(v, 2) for v in ent.get("Pos", [])]
+                        print(
+                            f"    CAT   UUID={cuuid} | Variant={ent.get('variant')} | CollarColor={ent.get('CollarColor')} "
+                            f"| Owner={owner_name} | Pos={pos}"
+                        )
+                    elif eid == "minecraft:cow" and ent.get("Age", 0) < 0:
+                        found_any = True
+                        muuid = int_array_to_uuid(ent["UUID"]) if "UUID" in ent else "?"
+                        pos = [round(v, 2) for v in ent.get("Pos", [])]
+                        print(f"    CALF  UUID={muuid} | Age={ent.get('Age')} | Pos={pos}")
+        if not found_any:
+            print("    (No tamed horses/cats or calves found)")
         print("\n=== Verification Complete: Authentic Minecraft Server World ===")
 
 
