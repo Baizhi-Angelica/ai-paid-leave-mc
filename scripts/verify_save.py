@@ -7,7 +7,7 @@ Directly parses binary NBT (level.dat, playerdata/*.dat), Anvil region chunks
 and advancements inside a zipped world save (e.g. Orange-Bay-Chestnut-Save.zip).
 
 Usage:
-    python scripts/verify_save.py path/to/Orange-Bay-Chestnut-Save.zip
+    python scripts/verify_save.py path/to/Orange-Bay-Together.zip
 """
 
 import gzip
@@ -19,6 +19,10 @@ import sys
 import uuid
 import zipfile
 from pathlib import Path
+
+# The calf in the Day 18 save has grown up. Match its permanent identifier,
+# since a different calf can be younger or closer to the sign in the next save.
+MALT_UUID = "e5673769-4ae6-4283-8984-3ea439c50740"
 
 
 def read_nbt(buf: bytes) -> dict:
@@ -182,27 +186,45 @@ def verify_archive(zip_path: Path) -> None:
         # 3. Signs & signed written books decoded directly from Anvil region .mca
         print("[3] In-World Signs & Signed Books Decoded from Anvil .mca Chunks")
         sign_count = 0
-        books = []
+        books = {}
         for mca in sorted(n for n in names if n.startswith(wprefix + "region/r.") and n.endswith(".mca")):
             for ch in parse_mca_chunks(z.read(mca)):
                 for be in ch.get("block_entities", []):
                     bid = be.get("id", "")
+                    pos = (be.get("x"), be.get("y"), be.get("z"))
                     if "sign" in bid:
                         sign_count += 1
-                        x, y, zc = be.get("x"), be.get("y"), be.get("z")
                         lines = be.get("front_text", {}).get("messages", [])
-                        print(f"    SIGN ({x}, {y}, {zc}) -> {' / '.join(str(line) for line in lines)}")
+                        print(f"    SIGN {pos} -> {' / '.join(map(str, lines))}")
+                        # One sign can hold two different years of the story.
+                        back = be.get("back_text", {}).get("messages", [])
+                        if any(back):
+                            print(f"    BACK {pos} -> {' / '.join(map(str, back))}")
                     for it in be.get("Items", []):
+                        if it.get("id") in ("minecraft:apple", "minecraft:bowl"):
+                            print(f"    ITEM {pos} -> {it['id']} x{it.get('count', 1)}")
                         if it.get("id") == "minecraft:written_book":
                             content = it.get("components", {}).get("minecraft:written_book_content", {})
                             title = content.get("title", {}).get("raw", "?")
                             author = content.get("author", "?")
-                            pages = len(content.get("pages", []))
-                            books.append((be.get("x"), be.get("y"), be.get("z"), bid, title, author, pages))
+                            pages = content.get("pages", [])
+                            # Minecraft can omit the default generation on a signed original.
+                            generation = content.get("generation", 0)
+                            print(f"    BOOK {pos} [{bid}] -> 《{title}》 by {author} "
+                                  f"({len(pages)} pages, generation={generation})")
+                            if generation in (0, 1) and title == "等你来了就发车":
+                                books[pos, generation] = (author, pages)
         if sign_count == 0:
             print("    (No signs found)")
-        for bx, by, bz, bid, title, author, pages in books:
-            print(f"    BOOK ({bx}, {by}, {bz}) [{bid}] -> 《{title}》 by {author} ({pages} pages)")
+        print(f"    Signs: {sign_count}")
+        # Older releases predate the hill library. Only compare when both
+        # editions are present, and compare the page contents, not just counts.
+        original = books.get(((17, 63, 71), 0))
+        copy = books.get(((-31, 112, -55), 1))
+        if original and copy:
+            if original != copy:
+                raise ValueError("The library copy differs from the signed original.")
+            print(f"    Library copy matches the original author and all {len(original[1])} pages.")
         print()
 
         # 4. Tamed horses, tamed cats & baby calves decoded from entity .mca
@@ -234,14 +256,20 @@ def verify_archive(zip_path: Path) -> None:
                             f"    CAT   UUID={cuuid} | Variant={ent.get('variant')} | CollarColor={ent.get('CollarColor')} "
                             f"| Owner={owner_name} | Pos={pos}"
                         )
-                    elif eid == "minecraft:cow" and ent.get("Age", 0) < 0:
-                        found_any = True
+                    elif eid == "minecraft:cow":
                         muuid = int_array_to_uuid(ent["UUID"]) if "UUID" in ent else "?"
+                        young = ent.get("Age", 0) < 0
+                        if not young and muuid != MALT_UUID:
+                            continue
+                        found_any = True
+                        label = "CALF" if young else "COW"
+                        if muuid == MALT_UUID:
+                            label += " (Malt)"
                         pos = [round(v, 2) for v in ent.get("Pos", [])]
-                        print(f"    CALF  UUID={muuid} | Age={ent.get('Age')} | Pos={pos}")
+                        print(f"    {label} UUID={muuid} | Age={ent.get('Age')} | Pos={pos}")
         if not found_any:
             print("    (No tamed horses/cats or calves found)")
-        print("\n=== Verification Complete: Authentic Minecraft Server World ===")
+    print("\n=== Save inspection complete ===")
 
 
 if __name__ == "__main__":

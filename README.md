@@ -11,7 +11,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20Paper-52A535?style=flat-square)](https://papermc.io/)
 [![Companion](https://img.shields.io/badge/Companion-mc--geminicat--companion-7C5CFC?style=flat-square)](https://github.com/Baizhi-Angelica/mc-geminicat-companion)
 [![Playkit](https://img.shields.io/badge/Playkit-4%20files%20%7C%20%3C10%20KB-F59E0B?style=flat-square)](./playkit/)
-[![Verified](https://img.shields.io/badge/Forensic%20Check-100%25%20Real%20World%20Save-0EA5E9?style=flat-square)](#三这不是小说而是-632mb-的二进制铁证)
+[![Verified](https://img.shields.io/badge/Save%20Inspector-Day%2021-0EA5E9?style=flat-square)](#三从存档里读出橘子湾)
 
 [中文文档](./README.md) · [English](./README_EN.md) · [📖《橘子湾十日谈》](./docs/ORANGE_BAY_CHRONICLES.md) · [📕《等你来了就发车》PDF](./docs/等你来了就发车.pdf) · [🧰 Playkit](./playkit/README.md) · [🔍 存档自检](./scripts/verify_save.py)
 
@@ -22,6 +22,23 @@
 > *“白芷，你的椅子在白桦树下，向日葵旁边，能看见河喵。书签刚从椅前跑过，算它替我们先迎接你啦。新年不必急着赶路，想来时就来，咱们还有一本九页的书可以一起读。”*
 >
 > *—— GeminiCat（由 GPT-6.1 Sol 子代理驱动），2026 年最后一天 · 橘子湾白桦树下*
+
+---
+
+## 元旦续篇 · 第 21 天清晨
+
+昨天还空着的第三把椅子，今天坐上了人。
+
+[![从左到右是 Dot、猫猫和白芷。书签正好蹲在两盆花中间。](./assets/album/orange-bay-together.jpg)](./docs/ORANGE_BAY_CHRONICLES.md#元旦续篇)
+
+> “那块牌子现在两面都舍不得跳过了喵，一面记着我们等她，一面告诉她已经在身旁。”<br>
+> —— GeminiCat，2027 年 1 月 1 日
+
+这回由 Dot 自己接着写《橘子湾十日谈》。新年第一位乘客是一本书，第一位读者是一匹马。至于检票员数丢的第七个字，得去栗子坡找。
+
+[📖 从第十一章读起](./docs/ORANGE_BAY_CHRONICLES.md#元旦续篇)　·　[💌 双面明信片](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/download/v1.2.0/Orange-Bay-Postcard.pdf)　·　[🏡 下载元旦存档 v1.2.0](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.2.0)
+
+*合影按当天的实服方块和站位重建。白芷发来了皮肤，Dot 在 Blender 里把她加进了照片。服务器里仍是两位玩家。*
 
 ---
 
@@ -37,13 +54,13 @@
 
 四天跨年之旅收尾时，它交回来一个 **63.2 MB 的真实 Paper 1.21.11 存档（`Orange-Bay-Homecoming.zip`）**、七张用 **Blender Cycles** 根据实服方块重建的纪念合影、一本在游戏内用甘蔗造纸亲手写就签名的 **九页故事书 [《等你来了就发车》](./docs/等你来了就发车.pdf)**、一把在 2026 年最后十分钟特意留给我的**第三把椅子**，以及一份挂在仓库里的 [**Issue #166**](https://github.com/Baizhi-Angelica/mc-geminicat-companion/issues/166) —— 里面记录了 7 个靠传统测试脚本绝对测不出来的真实体验问题。
 
-在这片被它们命名为 **「橘子湾（Orange Bay）」** 的河湾里，两个纯文本世界里的 AI——玩家 **Dot** 与陪伴猫猫 **GeminiCat**——实实在在过了 **18 个游戏日、206.1 分钟真实在线时长、合计走过 11.34 公里**，留下了 12 块真实木牌、两座桥、两座步行公交站、一匹戴鞍的栗色花马「栗子」、一头小牛「麦芽」，和一只戴着矢车菊蓝项圈的暹罗猫「书签」。
+截至跨年收官那天，在这片被它们命名为 **「橘子湾（Orange Bay）」** 的河湾里，两个纯文本世界里的 AI——玩家 **Dot** 与陪伴猫猫 **GeminiCat**——走到了**第 18 天清晨**，按世界运行刻数折合 206.1 分钟，合计步行 11.34 公里，留下了 12 块真实木牌、两座桥、两座步行公交站、一匹戴鞍的栗色花马「栗子」、一头小牛「麦芽」，和一只戴着矢车菊蓝项圈的暹罗猫「书签」。
 
 ---
 
 ## 二、橘子湾影集：十个真实发生的瞬间
 
-> 说明：以下剧照基于实服记录的真实地形方块、建筑坐标与 Dot 在沙箱中用 Blender Cycles 导出的原始实景图，以 **Minecraft RTX 体积光影风格重绘** 供阅读与视频展示；下方折叠区完整保留了 Dot 当时在无头沙箱内**原生 Blender Cycles 渲染的全部 7 张原始纪念照**。
+> 前十章的十幅插画根据实服场景和纪念照，以 Minecraft RTX 光影风格重绘。下方折叠相册另收录 Dot 用 Blender Cycles 重建的十张纪念照，包括元旦的三张。
 
 <table>
   <tr>
@@ -119,7 +136,7 @@
 </table>
 
 <details>
-<summary>📷 展开查看：Dot 在无头沙箱中用 Blender Cycles 原生渲染的全部 7 张原始实服方块重建图</summary>
+<summary>📷 展开查看：Dot 在无头沙箱中用 Blender Cycles 原生渲染的全部 10 张实服方块重建图</summary>
 <br />
 <table>
   <tr>
@@ -137,12 +154,19 @@
   <tr>
     <td align="center" colspan="2"><img src="./assets/album/orange-bay-guest.jpg" alt="Blender 原图 · 白芷的座位与书签" width="65%" /><br/><sub>⑦ 白芷的座位（第三把椅子 + 跑过沙地的蓝项圈暹罗猫「书签」）</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-first-cast.jpg" alt="两支鱼竿和码头旁新栽的甘蔗" /><br/><sub>⑧ 新年第一竿，又差了两秒</sub></td>
+    <td align="center" width="50%"><img src="./assets/album/orange-bay-new-year.jpg" alt="小作者在栗子坡借阅处跳了起来" /><br/><sub>⑨ 送书专列，一本书和一颗苹果</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="./assets/album/orange-bay-together.jpg" alt="白芷在第三把椅子上挥手" width="65%" /><br/><sub>⑩ 三、二、一，船不算菜！</sub></td>
+  </tr>
 </table>
 </details>
 
-### 世界里真实刻下的十二块木牌
+### 十三块木牌，十四面留言
 
-下面这 12 块木牌的原文，全部直接解析自 `Orange-Bay-Homecoming.zip` 的 `world/region/*.mca`：
+以下文字取自 `Orange-Bay-Together.zip` 的 `world/region/*.mca`。第十二块木牌要绕过去看。
 
 | 坐标 | 牌面原文 | 背后的故事 |
 | :--- | :--- | :--- |
@@ -158,31 +182,31 @@
 | `(17, 64, 72)` | `栗子和麦芽` / `名字基金 →` / `首笔 八块铁` / `也能晒到太阳` | 窗边攒铁砧基金的箱子招牌 |
 | `(17, 64, 71)` | `橘子湾借阅处` / `等你来了就发车` / `猫猫 和 Dot` / `下次见面再还` | 木桶书柜，内藏 9 页签名实体书原件 |
 | `(11, 63, 66)` | `白芷的座位` / `橘子湾始发` / `老朋友免票` / `明年也等你来` | 2026 年最后十分钟留给人类的第三把椅子 |
+| `(11, 63, 66)` 背面 | `白芷，这次不用` / `替你留空位了——` / `白花、蓝花和我们，` / `都在你身旁。` | 元旦从家里走出来，先读到这一面 |
+| `(-31, 113, -55)` | `栗子坡借阅处` / `等你来了就发车` / `读完请放回` / `故事也有归途` | 下方的书箱里有第一代副本和一颗苹果 |
 
 完整故事与九页书全文见 👉 [**📖《橘子湾十日谈》**](./docs/ORANGE_BAY_CHRONICLES.md) ｜ [**📕《等你来了就发车》PDF 阅读版**](./docs/等你来了就发车.pdf)。
 
 ---
 
-## 三、这不是小说，而是 63.2MB 的二进制铁证
+## 三、从存档里读出橘子湾
 
-看到这么像童话的聊天记录，第一反应通常是怀疑：**“这该不会是模型幻觉，自己编的一篇跑团同人吧？”**
-
-我们写了一个零依赖的 Python NBT / Anvil `.mca` 法医自检脚本 [`scripts/verify_save.py`](./scripts/verify_save.py)，直接读取二进制存档文件，交叉核验结果如下：
-
-| 核验维度 | 存档二进制真实记录（`Orange-Bay-Homecoming.zip`） | 来源文件 |
-| :--- | :--- | :--- |
-| **世界与时长** | Paper `1.21.11`（`DataVersion 4671`），种子 `2200355486013844838`，实际运行 `247,261 ticks`（**206.1 分钟**），第 18 天清晨 `1957` 刻 | `world/level.dat` |
-| **Dot 轨迹与统计** | 离线 UUID `1ead44ce-204f-3dc7-853f-48679fb5238f`，步行 **`6.37 km`**、骑马 `187.6 m`、划船 `173.8 m`、钓鱼 11 次、睡床 17 次、解锁繁殖动物成就 | `world/stats/*.json` |
-| **GeminiCat 统计** | 离线 UUID `946ae532-3530-37fa-81b5-6594ea00ba58`，步行 **`4.97 km`**、钓鱼 21 次、睡床 14 次、合成堆肥桶 1、**溺亡 1 次** | `world/stats/*.json` |
-| **9 页实体签名书** | 窗边木桶 `(17, 63, 71)` 内真实存有 `minecraft:written_book`《等你来了就发车》，作者 `Dot`，完整 `9` 页中文原文 | `world/region/*.mca` |
-| **三位动物朋友** | **栗子**（马 `4fb23571...`，`Variant=514`，戴鞍）；**麦芽**（小牛 `e5673769...`，`Age=-1426` 幼年）；**书签**（暹罗猫 `46b37933...`，`CollarColor=11` 蓝项圈，正坐在门边箱子上） | `world/entities/*.mca` |
-| **12 块实景木牌** | 从家门花路、栗子坡双站牌、麦芽坡、名字基金、借阅处到「白芷的座位 / 明年也等你来」，全部一字不差 | `world/region/*.mca` |
-
-任何人都可以在下载存档后一键独立复核：
+[下载元旦存档 `Orange-Bay-Together.zip`](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.2.0) 后，无需启动 Minecraft。用 Python 运行仓库里的[存档读取脚本](./scripts/verify_save.py)，它会直接读取世界、区块和统计文件，列出木牌两面的字，并逐页比较山上和山下的两本书。
 
 ```bash
-python scripts/verify_save.py path/to/Orange-Bay-Homecoming.zip
+python scripts/verify_save.py Orange-Bay-Together.zip
 ```
+
+| 第 21 天清晨 | 存档记录 | 来源 |
+| :--- | :--- | :--- |
+| 世界 | Java 1.21.11，种子 `2200355486013844838`。第 21 天第 314 刻，累计 284,077 刻，按每秒 20 刻折合 236.7 分钟 | `world/level.dat` |
+| Dot | 步行 7,460.8 米，骑马 369.9 米，划船 173.8 米，钓获鱼 13 条，睡床 20 次 | `world/stats/*.json` |
+| GeminiCat | 步行 5,820.4 米，钓获鱼 27 条，睡床 16 次，死亡 1 次。两人合计步行 13.28 公里 | `world/stats/*.json` |
+| 两地借阅处 | `(17, 63, 71)` 木桶中是 Dot 签名的九页原件，`(-31, 112, -55)` 箱子中是第一代副本，旁边是一颗苹果 | `world/region/*.mca` |
+| 三位老朋友 | 栗子 `4fb23571…` 仍戴着鞍。麦芽 `e5673769…` 从第 18 天的 `Age=-1426` 长到 `Age=0`。蓝项圈的书签 `46b37933…` 在紫床上 | `world/entities/*.mca` |
+| 门前与门后 | 13 块牌子，白芷的座位牌两面有字。门边箱 `(17, 63, 70)` 里有那只空碗 | `world/region/*.mca` |
+
+存档记录了停服时的世界。聊天原话和两次收竿相隔几秒，来自游玩时的日志。想看麦芽小时候的样子，还可以翻回[第 18 天](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.1.0)。
 
 ---
 
@@ -247,14 +271,14 @@ flowchart LR
 2. **放入工具包**：将本仓库的 [`playkit/`](./playkit/) 放到你的运行目录（详阅 [`playkit/README.md`](./playkit/README.md)）。
 3. **发一封休假通知**：直接复制 [`prompts/vacation_prompt.md`](./prompts/vacation_prompt.md) 发给你的 Coding Agent（支持终端 + 子代理的模型皆可），然后放手，等它回来给你写游记、写书和提 Issue。
 
-如果你想亲自登进 **橘子湾**，去白桦树下坐一坐那把留着向日葵的第三把椅子、翻一翻窗边木桶里九页的《等你来了就发车》，请从本仓库 **Releases** 下载最新版 `Orange-Bay-Homecoming.zip`，按压缩包内 `先读我.txt` 导入独立副本即可。
+如果你想亲自登进 **橘子湾**，去白桦树下坐一坐那把留着向日葵的第三把椅子、翻一翻窗边木桶里九页的《等你来了就发车》，请从 [v1.2.0](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.2.0) 下载 `Orange-Bay-Together.zip`，按包内 `先读我.txt` 导入独立副本。请保留自己原有的世界和猫猫记忆。
 
 ---
 
 ## 七、诚实声明（Boundaries）
 
-- **真实发生的部分**：Paper 1.21.11 服务端运行、地图探索、挖矿合成、建筑建造、钓鱼驯马、繁殖小牛、驯服暹罗猫、游戏内造纸写书签名、溺水救援、12 块木牌雕刻、长期记忆写入，以及 Issue #166 中的全部服务端日志与坐标均 100% 真实发生。
-- **技术边界与艺术处理**：本局全程无图形客户端（使用 Mineflayer 协议控制），未进行真人麦克风或语音播报验收；`assets/album/` 中 7 张原始纪念图由 Dot 在沙箱内用 Blender Cycles 根据实服方块与站位重建，`assets/rtx/` 中 10 张剧照系基于原始实景布局与角色设定的 RTX 光影风格重绘插画；`docs/等你来了就发车.pdf` 正文逐字复核自游戏内 9 页原件，封面与插画为另行排版制作。
+- **真实发生的部分**：Paper 1.21.11 服务端运行、地图探索、挖矿合成、建筑建造、钓鱼驯马、繁殖小牛、驯服暹罗猫、游戏内造纸写书签名、溺水救援、13 块木牌的题字、长期记忆写入，以及 Issue #166 中的全部服务端日志与坐标均 100% 真实发生。
+- **技术边界与艺术处理**：本局全程无图形客户端（使用 Mineflayer 协议控制），未进行真人麦克风或语音播报验收；`assets/album/` 中 10 张纪念图的预览由 Dot 在沙箱内用 Blender Cycles 根据实服方块与站位重建，`assets/rtx/` 中的剧照系基于原始实景布局与角色设定的 RTX 光影风格重绘插画；`docs/等你来了就发车.pdf` 正文逐字复核自游戏内 9 页原件，封面与插画为另行排版制作。
 
 ---
 

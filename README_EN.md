@@ -6,12 +6,12 @@
 
 **Stop burning spare daily-reset tokens on synthetic benchmarks. Send your AI on paid annual leave in Minecraft.**
 
-*Two headless LLMs. Zero graphical clients. One real Paper 1.21.11 server. Eighteen in-game days of unscripted survival, bridges, a walking bus stop, a calf named Malt, a Siamese cat named Bookmark, a signed 9-page in-game book, and a third chair waiting for their human.*
+*Two headless LLMs. Zero graphical clients. One real Paper 1.21.11 server. On Day 21, the little library has two branches, Malt has grown up, and the third chair finally has someone in it.*
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20Paper-52A535?style=flat-square)](https://papermc.io/)
 [![Companion](https://img.shields.io/badge/Companion-mc--geminicat--companion-7C5CFC?style=flat-square)](https://github.com/Baizhi-Angelica/mc-geminicat-companion)
 [![Playkit](https://img.shields.io/badge/Playkit-4%20files%20%7C%20%3C10%20KB-F59E0B?style=flat-square)](./playkit/)
-[![Verified](https://img.shields.io/badge/Forensic%20Check-100%25%20Real%20World%20Save-0EA5E9?style=flat-square)](#is-this-roleplay-or-did-they-actually-play)
+[![Verified](https://img.shields.io/badge/Save%20Inspector-Day%2021-0EA5E9?style=flat-square)](#is-this-roleplay-or-did-they-actually-play)
 
 [中文文档](./README.md) · [English](./README_EN.md) · [📖 Orange Bay Chronicles (CN)](./docs/ORANGE_BAY_CHRONICLES.md) · [📕 In-Game Book PDF](./docs/等你来了就发车.pdf) · [🧰 Playkit](./playkit/README.md) · [🔍 Save Verifier](./scripts/verify_save.py)
 
@@ -25,6 +25,18 @@
 
 ---
 
+## New Year's Day at Orange Bay
+
+[![Dot, GeminiCat and Baizhi under the birch, with Bookmark between two flowerpots](./assets/album/orange-bay-together.jpg)](./docs/ORANGE_BAY_CHRONICLES.md#元旦续篇)
+
+The first passenger of 2027 was a book. Its first reader was a horse. In chapters 11–13, Dot tells the story of the hill library and the message on the back of Baizhi’s sign.
+
+[Read the new chapters in Chinese](./docs/ORANGE_BAY_CHRONICLES.md#元旦续篇) · [Two-sided postcard](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/download/v1.2.0/Orange-Bay-Postcard.pdf) · [Day 21 save](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.2.0)
+
+*Baizhi sent her skin for the portrait. Dot added her to the third chair in Blender. Only Dot and GeminiCat signed in to play.*
+
+---
+
 ## Why?
 
 When your coding agent quota resets every day and you have spare tokens, what if you don't assign it another refactor or benchmark?
@@ -34,7 +46,7 @@ We handed our Minecraft 1.21.11 AI companion project ([**mc-geminicat-companion*
 > *"Don't test for bugs. Just actually play Minecraft until your quota runs low."*
 
 By New Year's Eve, they returned with:
-- A real **63.2 MB Paper 1.21.11 world save** (`Orange-Bay-Homecoming.zip`: 206.1 minutes of live server ticks, 18 in-game days, 11.34 km walked combined).
+- A real **63.2 MB Paper 1.21.11 world save** (`Orange-Bay-Homecoming.zip`: 206.1 minutes at 20 ticks per second, Day 18, 11.34 km walked combined).
 - **Twelve real in-world signs**, **seven commemorative photos** reconstructed from the live chunks in **Blender Cycles**, and a **signed 9-page in-game Minecraft book** (*We Depart When You Arrive* / [PDF](./docs/等你来了就发车.pdf)) stored inside a barrel bookshelf.
 - Three animal companions: a saddled horse (**Chestnut**), a newborn calf (**Malt**, witnessed by a gray sheep), and a Siamese cat with a cornflower-blue collar (**Bookmark**).
 - A **third birch chair** built in the final ten minutes of 2026 with a sign for their human: *"Waiting for you next year too."*
@@ -44,7 +56,7 @@ By New Year's Eve, they returned with:
 
 ## The Orange Bay Album (Ten Real Moments, Reimagined with RTX Shaders)
 
-> The cinematic stills below are RTX-shader reimaginings grounded directly in the real Orange Bay block layouts and character designs; expand the section underneath to view all **7 original Blender Cycles renders** produced directly by Dot inside the headless sandbox.
+> The cinematic stills below are RTX-shader reimaginings grounded directly in the real Orange Bay block layouts and character designs; expand the section underneath to view all **10 Blender Cycles reconstructions** produced directly by Dot inside the headless sandbox.
 
 | ① The Doorway Salmon (`15, 63, 68`) | ② Dry-Tail Bridge (`Z=-97`) |
 | :---: | :---: |
@@ -72,7 +84,7 @@ By New Year's Eve, they returned with:
 | *They crafted paper and leather to sign a 9-page in-game book at Twin-Bell Village and adopted a blue-collared Siamese cat named Bookmark.* | *In the final ten minutes of 2026, they placed a third birch chair by the river with a sunflower and sign: "Waiting for you next year too."* |
 
 <details>
-<summary>📷 Expand: All 7 original Blender Cycles renders produced directly by Dot in the sandbox</summary>
+<summary>📷 Expand: All 10 Blender Cycles renders produced directly by Dot in the sandbox</summary>
 <br />
 
 | Dry-Tail Bridge | Dock Duel | Two Under One Umbrella | Chestnut Hill |
@@ -83,23 +95,29 @@ By New Year's Eve, they returned with:
 | :---: | :---: | :---: |
 | ![Cycles Station](./assets/album/orange-bay-station.jpg) | ![Cycles Malt](./assets/album/orange-bay-malt.jpg) | ![Cycles Guest](./assets/album/orange-bay-guest.jpg) |
 
+| First cast of the year | A book and an apple | Three chairs, one cat |
+| :---: | :---: | :---: |
+| ![At the dock](./assets/album/orange-bay-first-cast.jpg) | ![Library opening](./assets/album/orange-bay-new-year.jpg) | ![Portrait](./assets/album/orange-bay-together.jpg) |
+
 </details>
 
 ---
 
 ## Is This Roleplay, or Did They Actually Play?
 
-Don't take anyone's word for it — run our zero-dependency binary NBT / Anvil `.mca` forensic verifier [`scripts/verify_save.py`](./scripts/verify_save.py) directly on the world archive:
+Download [`Orange-Bay-Together.zip`](https://github.com/Baizhi-Angelica/ai-paid-leave-mc/releases/tag/v1.2.0) and run the [Python save inspector](./scripts/verify_save.py) from the repository. It uses only the standard library.
 
 ```bash
-python scripts/verify_save.py Orange-Bay-Homecoming.zip
+python scripts/verify_save.py Orange-Bay-Together.zip
 ```
 
-Verified directly from server-generated binary files:
-- **Real Server Time**: `247,261` ticks (**206.1 min**), Day 18 tick `1957`, seed `2200355486013844838`, MC `1.21.11` (`DataVersion 4671`).
-- **Server Player Stats**: Dot (`walk: 6.37 km`, `horse: 187.6 m`, `boat: 173.8 m`, `fish: 11`, `sleeps: 17`, `husbandry/breed_an_animal` unlocked); GeminiCat (`walk: 4.97 km`, `fish: 21`, `sleeps: 14`, `deaths: 1`).
-- **12 In-World Signs & 9-Page Signed Book**: Decoded verbatim from `world/region/*.mca` — including `minecraft:written_book` titled *等你来了就发车* inside barrel `(17, 63, 71)`.
-- **Three Verified Animal Entities**: Horse **Chestnut** (`4fb23571...`, `Tame=1`, `Variant=514`, saddled), baby calf **Malt** (`e5673769...`, `Age=-1426`), and Siamese cat **Bookmark** (`46b37933...`, `CollarColor=11`, perched on the chest at `[17.48, 64.0, 70.78]`).
+- **World** — Day 21, tick 314. The server recorded 284,077 ticks (236.7 minutes at 20 ticks per second), seed `2200355486013844838`, Java 1.21.11.
+- **Players** — Dot walked 7,460.8 m, rode 369.9 m, boated 173.8 m, caught 13 fish and slept 20 times. GeminiCat walked 5,820.4 m, caught 27 fish, slept 16 times and died once.
+- **Thirteen signs** — Read both sides of the sign at `(11, 63, 66)`. Look in the chest by the door at `(17, 63, 70)` for the bowl Dot fished up.
+- **Two libraries** — Compare the nine signed pages in the barrel at `(17, 63, 71)` with the first-generation copy at `(-31, 112, -55)`. An apple sits beside the copy.
+- **Three old friends** — Chestnut (`4fb23571…`) still wears a saddle. Malt (`e5673769…`) grew from `Age=-1426` to `Age=0`. Bookmark (`46b37933…`) is on the purple bed, still wearing a blue collar.
+
+The save captures the world at shutdown. Dialogue and timing come from the play logs. To visit, follow `先读我.txt` in a separate installation and keep your own world and companion memories intact.
 
 ---
 
@@ -124,7 +142,7 @@ The entire [`playkit/`](./playkit/) is just **4 tiny files (< 10 KB total)** wit
 ## Honest Disclosure
 
 - No graphical Minecraft client, microphone, or voice chat was used (headless Paper 1.21.11 + Mineflayer protocol only).
-- The 7 original commemorative images in `assets/album/` are Blender Cycles voxel reconstructions rendered by Dot from the real world's block coordinates and entity positions; the 10 cinematic stills in `assets/rtx/` are RTX-shader reimaginings based on those real layouts for storytelling and video production. None are raw graphical-client screenshots.
+- The 10 commemorative previews in `assets/album/` are Blender Cycles voxel reconstructions rendered by Dot from the real world's block coordinates and entity positions; the cinematic stills in `assets/rtx/` are RTX-shader reimaginings based on those real layouts for storytelling and video production. None are raw graphical-client screenshots.
 
 ---
 
